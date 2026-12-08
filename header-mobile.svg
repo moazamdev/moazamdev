@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-labelledby="t d">
+  <title id="t">Moazam Ali — Aspiring cybersecurity analyst</title>
+  <desc id="d">Former design engineer, now learning how systems are attacked and defended. Focus: SOC and blue team. Open to: SOC internships and trainee roles. Currently: CyberOps Associate course. Previously: design and web engineering.</desc>
+  <style>
+    .bg{fill:#ffffff}.panel{fill:#ffffff;stroke:#e7e5e4}.line{stroke:#e7e5e4}.mark{fill:#6f6f6f}
+    .dot{fill:#d6d3d1}.fg{fill:#1f1f1f}.muted{fill:#5c5c5c}.subtle{fill:#6f6f6f}.accent{fill:#F6821F}
+    .sans{font-family:Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;letter-spacing:.08em}
+    .pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+    @media (prefers-color-scheme:dark){
+      .bg{fill:#0e0e0e}.panel{fill:#0e0e0e;stroke:#262626}.line{stroke:#262626}.mark{fill:#8c8c8c}
+      .dot{fill:#2b2b2b}.fg{fill:#ededed}.muted{fill:#a8a8a8}.subtle{fill:#8c8c8c}
+    }
+    @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+  </style>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle class="dot" cx="1" cy="1" r="1"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="m"><rect x="25" y="49" width="590" height="255" fill="url(#fade)"/></mask>
+    <path id="plus" class="mark" d="M-.5 -4.5h1v9h-1zM-4.5 -.5h9v1h-9z"/>
+  </defs>
+
+  <rect class="bg" width="640" height="520"/>
+  <rect x="25" y="49" width="590" height="255" fill="url(#dots)" mask="url(#m)"/>
+
+  <g class="line" stroke-width="1" shape-rendering="crispEdges">
+    <path d="M24.5 0V520M615.5 0V520"/>
+    <path d="M0 48.5H640M0 304.5H640M24 400.5H616M0 496.5H640"/>
+    <path d="M320.5 305V496"/>
+  </g>
+  <use href="#plus" x="24.5" y="48.5"/><use href="#plus" x="615.5" y="48.5"/>
+  <use href="#plus" x="24.5" y="304.5"/><use href="#plus" x="615.5" y="304.5"/>
+  <use href="#plus" x="24.5" y="496.5"/><use href="#plus" x="615.5" y="496.5"/>
+
+  <rect class="accent" x="44" y="19" width="11" height="11"/>
+  <text class="sans fg" x="63" y="30" font-size="18" font-weight="500" letter-spacing="-.01em">moazam<tspan class="subtle">.dev</tspan></text>
+  <text class="mono subtle" x="596" y="29" text-anchor="end">@MOAZAMDEV</text>
+
+  <rect class="panel" x="44.5" y="80.5" width="262" height="31" rx="15.5"/>
+  <circle class="accent pulse" cx="62" cy="96" r="3.5"/>
+  <text class="sans muted" x="74" y="101.5" font-size="15">Building security foundations</text>
+  <text class="sans fg" x="42" y="178" font-size="50" font-weight="600" letter-spacing="-.03em">Moazam Ali</text>
+  <text class="sans fg" x="44" y="220" font-size="25" font-weight="500" letter-spacing="-.015em">Aspiring cybersecurity analyst.</text>
+  <text class="sans muted" font-size="18"><tspan x="44" y="256">Former design engineer, now learning how</tspan><tspan x="44" y="281">systems are attacked and defended.</tspan></text>
+
+  <g class="mono subtle">
+    <text x="44" y="338">FOCUS</text><text x="340" y="338">OPEN TO</text>
+    <text x="44" y="434">CURRENTLY</text><text x="340" y="434">PREVIOUSLY</text>
+  </g>
+  <g class="sans fg" font-size="18" font-weight="500">
+    <text x="44" y="370">SOC &amp; blue team</text><text x="340" y="370">SOC internships</text>
+    <text x="44" y="466">CyberOps Associate</text><text x="340" y="466">Design &amp; web</text>
+  </g>
+</svg>
