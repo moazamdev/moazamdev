@@ -8,7 +8,7 @@
     .mono{font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;letter-spacing:.08em}
     .pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
     @media (prefers-color-scheme:dark){
-      .bg{fill:#0e0e0e}.panel{fill:#0e0e0e;stroke:#262626}.line{stroke:#262626}.mark{fill:#8c8c8c}
+      .bg{fill:#0d1117}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}.mark{fill:#8b949e}
       .dot{fill:#2b2b2b}.fg{fill:#ededed}.muted{fill:#a8a8a8}.subtle{fill:#8c8c8c}
     }
     @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
