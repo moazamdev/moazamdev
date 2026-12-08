@@ -17,5 +17,5 @@ jobs:
           feed_list: "https://moazam.dev/rss.xml"
           max_post_count: 5
           date_format: "UTC:mmm dd, yyyy"
-          template: "<samp>$date</samp> &nbsp; [$title]($url)<br/>$newline"
+          template: "- **[$title]($url)** &nbsp;<sub>$date</sub>$newline"
           commit_message: "chore: update latest blog posts"
