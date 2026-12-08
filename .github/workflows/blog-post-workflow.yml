@@ -17,5 +17,5 @@ jobs:
           feed_list: "https://moazam.dev/rss.xml"
           max_post_count: 5
           date_format: "UTC:mmm dd, yyyy"
-          template: "[$title]($url) &nbsp;<sub><samp>$date</samp></sub><br/>$newline"
+          template: '<tr><td><samp>$date</samp></td><td><b>$title</b></td><td align="right"><a href="$url"><img src="https://img.shields.io/badge/READ-21262d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJNNyA3aDEwdjEwTTcgMTdMMTcgNyIvPjwvc3ZnPg%3D%3D" alt="Read" /></a></td></tr>$newline'
           commit_message: "chore: update latest blog posts"
